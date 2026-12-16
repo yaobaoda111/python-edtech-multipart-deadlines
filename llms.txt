@@ -1,0 +1,19 @@
+# python-edtech-multipart-deadlines
+
+> Python multipart course-media uploads with learner deadlines and educator reporting.
+
+## What this repository proves
+
+User outcome: A runnable service sketch that combines resumable media transfer with a useful learner deadline report.
+Use case: course-media-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.multipart.create`
+
+Infrai capabilities used: storage.bucket.create, storage.multipart.create, storage.multipart.presign_part, storage.multipart.upload_part, storage.multipart.complete
+Runnable entry points: see README.md
+Verification sources: `tests/test_edtech_upload.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
